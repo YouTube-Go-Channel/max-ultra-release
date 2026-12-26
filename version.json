@@ -1,0 +1,11 @@
+{
+  "version": "0.4.2",
+  "program_zip": "builds/p_0.4.2.bin",
+  "enc": "aesgcm-bk",
+  "sha256": "8cde335bedd82fb3ec9125e916c2779901614ade60a371b116fcf1851a5fb801",
+  "size": 72782757,
+  "notes_enc": "uXT7olmZL6WXRp4vHu0JvkNou7lj9VUe76irMQoJMSlcCoBJxejcRDpW2PggyJrXhmpLN7xCEfxT6dBkmIv+FV/O7ztKEehPrVn4Oi/4BP2ktwGkB2NyX/ZE68q1Dz011MXQtW/l/GFOZxO5Bwk0l1gpSI18CxdHo/vyyB6IlZ0RXr2WaIs3E4Kg7fvRpYWTWtgXIW/RpLtdGPsiozvsqHG+U9yybOvcyit2mSIER87SDBOcd6g00mtxGWI7er2Um3BRKbscFxiddqF37yJWEdv67m/rb0UnENs2tGXVxxYquKMu8PEpU/e45H1nDVODzqGjrrtDej35E5lS5GLKlYHMlyYN1p2BBWRPARj3P9vQqV3Ih4D/H9Pd8bcrF4988ipOYpoRUSPkGcUqDwUw2OO08ZLVvTFL3wYRm+YerybobaQHB3kYUFysdp4G8v/zGp+JqtJeXgkSDjmBu5QCbjCy/YZIXznzvnq4BxQLJVvC35p6DJ38QTMn3bduu8EUXcF8Xl16KbBkY2J8GIzR5bEG49GkZMgWmMB5QlYVK7WfCvdv52edoyPHEbmKB++NoFq8nhNkloxUv9bimy/C+8FYO8K8pirR3gs5mCgXuneG5cIkVvFDVGMkJzekq6U73D8k2l/HvyIm/QMZITcK0o+ymvg+0Uovw4lcbTnfcWwE/K3/LQzIZBBjEbIm1NyYSQJFQ6DtsK7KIBsfLXgsJceq2uRHpw5PPrOrrv4KgluZ4Q==",
+  "scenarios_zip": "",
+  "scenarios_sha256": "",
+  "sig": "1zSy6oOMwRdzFTfq0qw9ZjnHiCmuR6GEjg+Kqac9fTlXp063UzJAKvNYHRCHq5An6mLv7UkdAcoS5rOlrlWSCQ=="
+}
