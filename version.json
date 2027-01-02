@@ -1,0 +1,11 @@
+{
+  "version": "0.7.6",
+  "program_zip": "builds/p_0.7.6.bin",
+  "enc": "aesgcm-bk",
+  "sha256": "c339014e40cd6c5ed7718aaafc064d98e4c74d0c505807e140941f6220e88650",
+  "size": 95678548,
+  "notes_enc": "KoK4EnZjb9qQlObOVZo4o0YePMw6py+DQbBUocbvNfQATyEm5QaL8nvDGut6XbFWknRuSZCOltrijm2/iAbPb4B2UWk8uOaEcs00J4rMCLrxzqXC507hNV/NnyxBl7GEVCiSlwvHH8UcPGUBZk2TMxfRUxVB6HELXQKLUNqiFkWA77C4puvCoBZ9NYr1LZ6J1v8jHY1psRUSbH3ttY/eHOPVkEorMmlxXtYeYJLURSZVazOt7ud/3XCTY+ijsArG1mDTiAjMoYLSoWIU+A0O9B6niheoTYz59sG6tyQTSqSPHgUwVi/ZzpMte3YSuOCGw+xR1TwIx8LZ10xKdQ4lF4elc7Fw4VZMDw6Kh75aljxKKzSWXDbRxWid1c9agZaFMTdhagoz9ODBbJyUx7YSzXoeB486aSjMdW5R3KxXKrTV0qPYgO9b0HniX3h69B5NBMx1eCLQ0ZBeh9JYmSuUlw==",
+  "scenarios_zip": "",
+  "scenarios_sha256": "",
+  "sig": "M8oM1q1a+9v7zBDoHhidOY7i/ZprBu027xA8rKUnbbsN9Ux6SSuXA3Ef+KBnQlOyWIl2hxqYErgyNa46rf6qBw=="
+}
